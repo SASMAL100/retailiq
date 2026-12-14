@@ -1,0 +1,11 @@
+pandas
+numpy
+duckdb
+lightgbm
+scikit-learn
+langgraph
+fastapi
+uvicorn
+streamlit
+anthropic
+httpx
